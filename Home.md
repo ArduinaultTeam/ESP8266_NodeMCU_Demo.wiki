@@ -1,6 +1,6 @@
-##Bienvenue au Wiki pour le développement du nodemcu Amica
+## Bienvenue au Wiki pour le développement du nodemcu Amica
 
-###Liste des projets à developper : 
+### Liste des projets à developper : 
 - Point d'accès
 - Se connecter à une page web
 - Récupérer des infos d'une page web
@@ -9,13 +9,13 @@
 - Communication entre 2 ESPs
 - Communication avec un Raspberry
 
-###Liste des cours à donner : 
+### Liste des cours à donner : 
 - Le wifi
 - L'HTML
 - Le bootstrap
 - Le json
 
-###Répartition des taches : 
+### Répartition des taches : 
 - Point d'accès basique(Sylvain, Thibaut)
 - Traitement des requetes (Sylvain)
 - Clignotement d'une led (Sylvain)
